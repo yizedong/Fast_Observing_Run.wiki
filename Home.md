@@ -20,7 +20,7 @@ This wiki covers telescope limits, calibration procedures, startup/shutdown, the
 
 ### Closure Criteria
 
-> **Tip:** Current weather conditions are displayed on the monitor to your right. If that window is missing, open a browser and go to `127.0.0.1:8050`.
+> **Tip:** Current weather conditions are displayed on [the monitor to your right](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/Monitor2.JPG). If that window is missing, open a browser and go to `127.0.0.1:8050`.
 
 | Condition | Threshold |
 |-----------|-----------|
