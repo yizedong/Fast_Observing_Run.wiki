@@ -44,6 +44,10 @@ First, verify that **Sky/Comp** is set to "Sky" and **Incand** is "Off".
 
 If sky twilight has not reached 18°, start with a standard star. The standard star catalog is `massey.mct` — see the [Standard Star Catalog](Standard-Star-Catalog) for details. If no appropriate standard is up at the start of the night, proceed with science targets until one rises.
 
+> **Many things can go wrong during the night.** Depending on the issue, you can recover by [restarting the Realtime System or doing the full restart procedure](Restarting-FAST-and-Galil).
+
+> **⚠️ Pointing Limit:** If you hit the telescope pointing limit, the telescope will stop moving. See [Recovering From a Limit Violation](Galil-TCS#recovering-from-a-limit-violation) to regain control.
+
 ### Target acquisition workflow
 
 1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**. The catalog should be prepared before the observing run and placed in `/Realtime/lib/catalogs` on the FLWO 60" server. Setting up an SSH key to the server is recommended to make transferring and updating catalogs easier — see [this guide](https://www.ssh.com/academy/ssh/copy-id) for instructions. If you are a real observer, you will be able to find the FLWO 60" server address.
