@@ -41,11 +41,12 @@ After calibrations are complete, run through this checklist **in order** (full p
 ## Night Observing
 
 First, verify that **Sky/Comp** is set to "Sky" and **Incand** is "Off".
+
 If sky twilight has not reached 18°, start with a standard star. The standard star catalog is `massey.mct` — see the [Standard Star Catalog](Standard-Star-Catalog) for details. If no appropriate standard is up at the start of the night, proceed with science targets until one rises.
 
 ### Target acquisition workflow
 
-1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**. Note: the catalog should be made prior observation and be sent to '/Realtime/lib/catalogs' following the format.
+1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**. Note: the catalog should be made prior to observation and be sent to '/Realtime/lib/catalogs' following the format.
 2. Check airmass (see [Telescope Limits](Telescope-Limits)):
    - West target: airmass < 2.0
    - East target: airmass < 1.45
