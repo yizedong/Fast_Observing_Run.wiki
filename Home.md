@@ -22,6 +22,7 @@ Afternoon calibration must begin **at least 3 hours before 12° twilight**.
    - Make sure the telescope is pointing to Zenith. If not, in the Controls window on [the monitor to your right](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/Monitor2.JPG), click **"Stow Mount at Zenith"**. Once it shows "Follow Target", click **"Hold Position"**.
    - Go to the chamber and fill the nitrogen (~7 min).
    - Note: bias/flats can be taken while filling nitrogen, but **lights must be off** during flats/bias — bring a flashlight.
+4. **Update the `qfast` date** — type `epar qfast` in the dedicated xterm window. Go to the `obsdate` row, enter the correct date, press Enter, then type `:q` to save and quit. If you accidentally exited the IRAF environment, type `ecl` to re-enter. See [FAST IRAF Parameters](FAST-IRAF-Parameters) for all `qfast` settings.
 
 ---
 
@@ -39,14 +40,15 @@ After calibrations are complete, run through this checklist **in order** (full p
 
 ## Night Observing
 
+First, verify that **Sky/Comp** is set to "Sky" and **Incand** is "Off".
 If sky twilight has not reached 18°, start with a standard star. The standard star catalog is `massey.mct` — see the [Standard Star Catalog](Standard-Star-Catalog) for details. If no appropriate standard is up at the start of the night, proceed with science targets until one rises.
 
 ### Target acquisition workflow
 
-1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**.
+1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**. Note: the catalog should be made prior observation and be sent to '/Realtime/lib/catalogs' following the format.
 2. Check airmass (see [Telescope Limits](Telescope-Limits)):
    - West target: airmass < 2.0
-   - East target: airmass < 1.3
+   - East target: airmass < 1.45
 3. Click **"Slew Enable"** to slew to the target.
 4. Once the slew finishes, compare the real-time image to your finding chart or the DS9 finder. Use the hand paddle to center the target on the slit.
 5. Click **"Begin Guide"** and select a guide star in the pop-up. Choose a star that is neither too bright nor too faint. Mark its position on the monitor with a sticker.
@@ -59,4 +61,16 @@ If sky twilight has not reached 18°, start with a standard star. The standard s
    - 10 s arc: `cexx`
    - Custom exposure: `cexv {20}`
 9. Move to the next target. **Wait until the ntcs GUI shows IDLE** before slewing.
-10. Quick-reduce a frame by typing `qf [56]` in the blue xterm window (replace `56` with your filename number). See [FAST IRAF Parameters](FAST-IRAF-Parameters) for `qfast` settings.
+10. Quick-reduce a frame by typing `qf [56]` in the blue xterm window (replace `56` with your filename number). Type `q` to quit a previous reduction. See [FAST IRAF Parameters](FAST-IRAF-Parameters) for `qfast` settings.
+
+## Shutdown and Morning Calibration
+
+Full procedure: [Startup and Shutdown](Startup-and-Shutdown).
+
+1. Turn off the guider. In the Controls window on [the monitor to your right](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/Monitor2.JPG), click **"Stow Mount at Zenith"**. Once the noise stops and it shows "Follow Target", click **"Hold Position"**. 
+2. Go to the chamber and turn off the drives.
+3. Close the mirror covers.
+4. Close the slit via the slit control website and turn on the A/C (see [Startup](#startup) for the bookmark locations).
+5. Fill the nitrogen.
+6. In **ntcs**, under "Tele Tasks", click **"Stow Dome"**.
+7. Take bias and flats — see [FAST Calibrations](FAST-Calibrations) for full details. In the meantime, complete the night log from the website.
