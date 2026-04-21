@@ -1,5 +1,16 @@
 # Restarting FAST and/or Galil
 
+For most issues (e.g. the `ntcs` window disappeared), restarting the Realtime System is sufficient. If that doesn't help (e.g. the TCS server appears to be down), follow the [Full Restart Procedure](#full-restart-procedure) below.
+
+## Restarting the Realtime System
+
+1. Exit the Realtime System on FLWO60: type `bye` or `exit` in the black "Telshell" window. If there is no command line, open a new xterm and type `killcom`.
+2. Type `gofast` in an xterm. This will relaunch the Realtime System and close/reopen the `ntcs`, `ds9`, and TelShell windows.
+3. In the TelShell pop-up, enter `2` to select 2×2 binning.
+4. In the small DS9 pop-up window, click **Preferences** and select **"Current Frame"**.
+5. Check everything as you did during [startup](Startup-and-Shutdown#startup).
+
+
 ## Axis Torque Pegged at Startup
 
 If one or both axis torque indicators (RA/DEC) are pegged at a limit after turning on drives:

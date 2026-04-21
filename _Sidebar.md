@@ -41,6 +41,7 @@
 <details>
 <summary><b><a href="/yizedong/Fast_Observing_Run/wiki/Restarting-FAST-and-Galil">Restarting FAST and Galil</a></b></summary>
 
+- [Restarting the Realtime System](Restarting-FAST-and-Galil#restarting-the-realtime-system)
 - [Axis Torque Pegged at Startup](Restarting-FAST-and-Galil#axis-torque-pegged-at-startup)
 - [Full Restart Procedure](Restarting-FAST-and-Galil#full-restart-procedure)
 
