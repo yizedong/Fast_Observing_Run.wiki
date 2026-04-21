@@ -16,3 +16,5 @@
 - **Good rule of thumb:** If Tierras is closed, the 60" should be closed as well.
 
 **Weather data:** https://veritas.sao.arizona.edu/~whanlon/ridgeWeather.html
+
+![Telescope limit diagram](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/TelescopeLimits.jpg)

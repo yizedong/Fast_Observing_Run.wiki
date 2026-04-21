@@ -1,3 +1,5 @@
+# Standard Star Catalog
+
 ## Blue Standards
 
 | Name | RA | Dec | Epoch | Exp |

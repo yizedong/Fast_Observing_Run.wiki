@@ -30,7 +30,7 @@ Afternoon calibration must begin **at least 3 hours before 12° twilight**.
 
 After calibrations are complete, run through this checklist **in order** (full procedure: [Startup and Shutdown](Startup-and-Shutdown)):
 
-1. Turn on the drives on the rack in the Chart Room. Verify that the **Axi Motor Torque** values are roughly 0 (see Monitor2.JPG). If torque is pegged, see [Restarting FAST and Galil](Restarting-FAST-and-Galil).
+1. Turn on the drives on the rack in the Chart Room. Verify that the **Axis Motor Torque** values are roughly 0 (see Monitor2.JPG). If torque is pegged, see [Restarting FAST and Galil](Restarting-FAST-and-Galil).
 2. In the yellow TCS GUI, click **"Dome On"** and **"Tracking On"** under "Tele Tasks".
 3. Open the slit via `192.33.141.174` on the second desktop (move cursor to bottom-right of screen 1, click to switch desktops). In the browser, open a new tab, go to bookmarks, and click **"60 INCH TELESCOPE SLIT CONTROL"**. Close the tab when done.
 4. Turn off chamber A/C via the **"60 INCH TELESCOPE THERMOSTAT"** bookmark.
@@ -46,7 +46,7 @@ If sky twilight has not reached 18°, start with a standard star. The standard s
 
 ### Target acquisition workflow
 
-1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**. Note: the catalog should be made prior to observation and be sent to '/Realtime/lib/catalogs' following the format.
+1. In the **ntcs** GUI (see [Galil TCS](Galil-TCS)), click **"New Coords"** and select your target from the catalog. To switch catalogs, click **"Load Cat"**. The catalog should be prepared before the observing run and placed in `/Realtime/lib/catalogs` on the FLWO 60" server. Setting up an SSH key to the server is recommended to make transferring and updating catalogs easier — see [this guide](https://www.ssh.com/academy/ssh/copy-id) for instructions. If you are a real observer, you will be able to find the FLWO 60" server address.
 2. Check airmass (see [Telescope Limits](Telescope-Limits)):
    - West target: airmass < 2.0
    - East target: airmass < 1.45
@@ -63,6 +63,8 @@ If sky twilight has not reached 18°, start with a standard star. The standard s
    - Custom exposure: `cexv {20}`
 9. Move to the next target. **Wait until the ntcs GUI shows IDLE** before slewing.
 10. Quick-reduce a frame by typing `qf [56]` in the blue xterm window (replace `56` with your filename number). Type `q` to quit a previous reduction. See [FAST IRAF Parameters](FAST-IRAF-Parameters) for `qfast` settings.
+
+---
 
 ## Shutdown and Morning Calibration
 
