@@ -16,8 +16,8 @@ A FAST observing night has three major phases: **afternoon calibration**, **nigh
 
 Afternoon calibration must begin **at least 3 hours before 12° twilight**.
 
-1. **Take dark frames** — collect 10 darks at 15 min each (~2.5 hrs total). You can return to the dorm during this time.
-2. **Take bias and flats** — once you return to the control room with everything you need for the night. See [FAST Calibrations](FAST-Calibrations) for full details.
+1. **Take dark frames** — collect 10 darks at 15 min each (~2.5 hrs total). Typical count: ~780. You can check the 2D image by typing `view 19` (replace `19` with your frame number). You can return to the dorm during this time.
+2. **Take bias and flats** — once you return to the control room with everything you need for the night. See [FAST Calibrations](FAST-Calibrations) for full details. Typical counts: ~780 for bias, ~31000 for flats. Flat counts must not exceed ~65000 (saturation).
 3. **Fill nitrogen to the camera:**
    - Make sure the telescope is pointing to Zenith. If not, in the Controls window on [the monitor to your right](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/Monitor2.JPG), click **"Stow Mount at Zenith"**. Once it shows "Follow Target", click **"Hold Position"**.
    - Go to the chamber and fill the nitrogen (~7 min).
@@ -58,15 +58,15 @@ If sky twilight has not reached 18°, start with a standard star. The standard s
 4. Once the slew finishes, compare the real-time image to your finding chart or the DS9 finder. Use the hand paddle to center the target on the slit.
 5. Click **"Begin Guide"** and select a guide star in the pop-up. Choose a star that is neither too bright nor too faint. Mark its position on the monitor with a sticker.
 6. In the **Telshell** terminal, start the exposure:
-   - Single exposure: `total [1800]`
-   - Multiple exposures: `repeat [2] total [1800]`
+   - Single exposure: `total 1800`
+   - Multiple exposures (e.g., 2 × 1800 s): `repeat 2 total 1800`
    - To interrupt: type `sac` in Telshell.
 7. Monitor guiding — if the star drifts off the slit, correct its position.
 8. After exposures finish, take an arc:
    - 10 s arc: `cexx`
-   - Custom exposure: `cexv {20}`
+   - Custom exposure time: `cexv 20` (replace `20` with desired seconds)
 9. Move to the next target. **Wait until the ntcs GUI shows IDLE** before slewing.
-10. Quick-reduce a frame by typing `qf [56]` in the blue xterm window (replace `56` with your filename number). Type `q` to quit a previous reduction. See [FAST IRAF Parameters](FAST-IRAF-Parameters) for `qfast` settings.
+10. Quick-reduce a frame by typing `qf 56` in the blue xterm window (replace `56` with your filename number). Type `q` to quit a previous reduction. See [FAST IRAF Parameters](FAST-IRAF-Parameters) for `qfast` settings.
 
 ---
 
