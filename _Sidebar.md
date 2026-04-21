@@ -61,3 +61,12 @@
 - [48" Error Recovery](Observer-Collateral-Duties#48-error-recovery)
 
 </details>
+
+<details>
+<summary><b><a href="/yizedong/Fast_Observing_Run/wiki/Standard-Star-Catalog">Standard Star Catalog</a></b></summary>
+
+- [Blue Standards](Standard-Star-Catalog#blue-standards)
+- [Red Standards](Standard-Star-Catalog#red-standards)
+- [Additional Standards](Standard-Star-Catalog#additional-standards)
+
+</details>
