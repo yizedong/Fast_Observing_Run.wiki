@@ -17,4 +17,6 @@
 
 **Weather data:** https://veritas.sao.arizona.edu/~whanlon/ridgeWeather.html
 
+*FLWO Tillinghast 1.5m pointing limits (plot by W. Brown, February 2020). The solid line shows the hard limits of the telescope; the dashed line marks airmass = 1.5. The telescope has tighter limits on the East side — targets rising in the East should be observed at airmass < 1.45.*
+
 ![Telescope limit diagram](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/TelescopeLimits.jpg)
