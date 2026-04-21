@@ -2,7 +2,7 @@
 
 This wiki covers telescope limits, calibration procedures, startup/shutdown, the Galil TCS, and observer duties for the 60" telescope at FLWO.
 
-**Other pages:** [Telescope Limits](Telescope-Limits) | [FAST Calibrations](FAST-Calibrations) | [Startup and Shutdown](Startup-and-Shutdown) | [Galil TCS](Galil-TCS) | [Restarting FAST and Galil](Restarting-FAST-and-Galil) | [FAST IRAF Parameters](FAST-IRAF-Parameters) | [Observer Collateral Duties](Observer-Collateral-Duties) | [Standard Star Catalog](Standard-Star-Catalog)
+**Other pages:** [Telescope Limits](Telescope-Limits) | [FAST Calibrations](FAST-Calibrations) | [Startup and Shutdown](Startup-and-Shutdown) | [Galil TCS](Galil-TCS) | [Restarting FAST and Galil](Restarting-FAST-and-Galil) | [FAST IRAF Parameters](FAST-IRAF-Parameters) | [Observer Collateral Duties](Observer-Collateral-Duties) | [Reduction Pipeline](Reduction-Pipeline) | [Standard Star Catalog](Standard-Star-Catalog)
 
 ---
 
