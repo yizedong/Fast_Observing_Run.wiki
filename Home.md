@@ -30,7 +30,7 @@ Afternoon calibration must begin **at least 3 hours before 12° twilight**.
 
 After calibrations are complete, run through this checklist **in order** (full procedure: [Startup and Shutdown](Startup-and-Shutdown)):
 
-1. Turn on the drives on the rack in the Chart Room. Verify that the **Axis Motor Torque** values are roughly 0 (see Monitor2.JPG). If torque is pegged, see [Restarting FAST and Galil](Restarting-FAST-and-Galil).
+1. Turn on the drives on the rack in the Chart Room. Verify that the **Axis Motor Torque** values are roughly 0 (see [Monitor2.JPG](https://raw.githubusercontent.com/yizedong/Fast_Observing_Run/main/figures/Monitor2.JPG)). If torque is pegged, see [Axis Torque Pegged at Startup](Restarting-FAST-and-Galil#axis-torque-pegged-at-startup).
 2. In the yellow TCS GUI, click **"Dome On"** and **"Tracking On"** under "Tele Tasks".
 3. Open the slit via `192.33.141.174` on the second desktop (move cursor to bottom-right of screen 1, click to switch desktops). In the browser, open a new tab, go to bookmarks, and click **"60 INCH TELESCOPE SLIT CONTROL"**. Close the tab when done.
 4. Turn off chamber A/C via the **"60 INCH TELESCOPE THERMOSTAT"** bookmark.
