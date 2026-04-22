@@ -60,12 +60,12 @@ If sky twilight has not reached 18°, start with a standard star. The standard s
 6. In the **Telshell** terminal, start the exposure:
    - Single exposure: `total 1800`
    - Multiple exposures (e.g., 2 × 1800 s): `repeat 2 total 1800`
-   - To interrupt: type `sac` in Telshell.
+   - To interrupt: type `sac` in Telshell. Note: the exposure will be interrupted and no data will be saved.
 7. Monitor guiding — if the star drifts off the slit, correct its position.
-8. After exposures finish, take an arc:
+8. After exposures finish (the ntcs GUI shows IDLE), take an arc:
    - 10 s arc: `cexx`
    - Custom exposure time: `cexv 20` (replace `20` with desired seconds)
-9. Move to the next target. **Wait until the ntcs GUI shows IDLE** before slewing.
+9. After taking an arc, move to the next target. **Wait until the ntcs GUI shows IDLE or the Telshell window shows "OKAY TO SLEW"** before slewing.
 10. Quick-reduce a frame by typing `qf 56` in the blue xterm window (replace `56` with your filename number). Type `q` to quit a previous reduction. See [FAST IRAF Parameters](FAST-IRAF-Parameters) for `qfast` settings.
 
 ---
